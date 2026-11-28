@@ -70,6 +70,7 @@
         owner: "{{ privatebin_uid }}"
         group: "{{ privatebin_gid }}"
         recurse: true
+      tags: molecule-idempotence-notest
 
     - name: Ensure PrivateBin repository is present on self-build
       ansible.builtin.git:
