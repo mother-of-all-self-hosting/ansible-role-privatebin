@@ -76,6 +76,7 @@
               {{ privatebin_container_network }}
           register: privatebin_network_deletion_result
           changed_when: privatebin_container_network in privatebin_network_deletion_result.stdout
+          failed_when: privatebin_network_deletion_result.rc != 0 and 'not found' not in privatebin_network_deletion_result.stderr
 
 - name: Check existence of PrivateBin local data path
   ansible.builtin.stat:
