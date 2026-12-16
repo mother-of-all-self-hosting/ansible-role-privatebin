@@ -55,6 +55,10 @@ Tests a standard PrivateBin installation with self-building the container image.
 
 Runs in CI only for branches that change a version in `defaults/main.yml`, and on demand via `workflow_dispatch`. Self-building clones and builds from source, which is slow, and it exercises nothing new until one of those versions moves.
 
+### `default-stale-container`
+
+Tests that PrivateBin is still considered to need a restart when its configuration changed, but the service was not restarted afterwards (e.g. because a previous run failed midway).
+
 ### `mariadb`
 
 Tests a standard PrivateBin installation with the MariaDB database.
