@@ -20,6 +20,8 @@
     - { "old": "privatebin_config_trafic_creators", "new": "privatebin_config_traffic_creators" }
     - { "old": "privatebin_config_trafic_exempted", "new": "privatebin_config_traffic_exempted" }
     - { "old": "privatebin_container_image_force_pull", "new": "<removed> (the new community.docker.docker_image_pull module handles this natively)" }
+    - { "old": "privatebin_http_header_xss_protection", "new": "<removed> (deprecated; use privatebin_http_header_content_security_policy instead)" }
+    - { "old": "privatebin_floc_optout_enabled", "new": "<removed> (FLoC opt-out setting is obsolete)" }
 
 - name: Fail if required PrivateBin settings not defined
   ansible.builtin.fail:
